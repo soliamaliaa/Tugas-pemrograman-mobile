@@ -1,0 +1,15 @@
+# Flutter build files
+build/
+.dart_tool/
+.packages
+.pub-cache/
+.idea/
+.vscode/
+android/.gradle/
+ios/Pods/
+*.iml
+*.log
+*.lock
+
+# Generated files
+pubspec.lock
